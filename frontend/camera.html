@@ -1,0 +1,144 @@
+                                                                                                                                                                        <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISL Vision | Live Camera Recognition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Navigation Bar to return to Landing Page -->
+    <nav class="camera-nav">
+        <div class="camera-nav-container">
+            <a href="index.html" class="nav-brand">
+                <span class="nav-logo-icon">🤟</span>
+                <div class="nav-brand-text">
+                    <span class="brand-title">ISL Vision</span>
+                    <span class="brand-sub">Live Recognition Studio</span>
+                </div>
+            </a>
+            <div class="nav-actions">
+                <a href="index.html" class="back-home-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="19" y1="12" x2="5" y2="12"></line>
+                        <polyline points="12 19 5 12 12 5"></polyline>
+                    </svg>
+                    <span>Back to Home</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <h1>🤟 Indian Sign Language Translator</h1>
+        <p>Real Time Sign Recognition & Translation System</p>
+    </header>
+
+    <div class="status" id="status">
+        ● Camera Not Started
+    </div>
+
+    <div class="container">
+
+        <!-- LEFT CAMERA SECTION -->
+        <div class="camera-section">
+            <h2>📷 Camera Feed</h2>
+            <div class="video-wrapper">
+                <video id="camera" autoplay playsinline></video>
+                <canvas id="blurCanvas" class="blurred-camera-canvas" aria-hidden="true"></canvas>
+                <canvas id="canvas"></canvas>
+            </div>
+
+            <div class="buttons">
+                <button class="btn-start" onclick="startCamera()">
+                    ▶ Start Camera
+                </button>
+                <button class="btn-stop" onclick="stopCamera()">
+                    ⏹ Stop Camera
+                </button>
+                <button id="blurToggle" class="btn-blur" onclick="toggleBackgroundBlur()" aria-pressed="false">
+                    Background Blur: OFF
+                </button>
+            </div>
+        </div>
+
+        <!-- RIGHT RESULT SECTION -->
+        <div class="result-section">
+            <h2>🌐 Translation Result</h2>
+
+            <div class="box box-prediction">
+                <div class="box-header">
+                    <span class="box-icon">⚡</span>
+                    <h3>Prediction</h3>
+                </div>
+                <p id="prediction">
+                    Waiting...
+                </p>
+            </div>
+
+            <div class="box box-english">
+                <div class="box-header">
+                    <span class="box-icon">🇬🇧</span>
+                    <h3>English</h3>
+                </div>
+                <p id="english">
+                    ---
+                </p>
+                <button onclick="speakEnglish()">
+                    🔊 Speak English
+                </button>
+            </div>
+
+            <div class="box box-kannada">
+                <div class="box-header">
+                    <span class="box-icon">🇮🇳</span>
+                    <h3>Kannada (ಕನ್ನಡ)</h3>
+                </div>
+                <p id="kannada">
+                    ---
+                </p>
+                <button onclick="speakKannada()">
+                    🔊 Speak Kannada
+                </button>
+            </div>
+
+            <div class="box box-hindi">
+                <div class="box-header">
+                    <span class="box-icon">🇮🇳</span>
+                    <h3>Hindi (हिंदी)</h3>
+                </div>
+                <p id="hindi">
+                    ---
+                </p>
+                <button onclick="speakHindi()">
+                    🔊 Speak Hindi
+                </button>
+            </div>
+
+            <button class="clear-btn" onclick="clearSentence()">
+                🗑 Clear Sentence
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Live Instructions Footer Tip -->
+    <div class="camera-footer-tips">
+        <div class="tip-card">
+            <span>💡 <strong>Quick Tips:</strong> Position your hand inside the camera frame with good lighting. Perform gestures steadily for optimal MediaPipe recognition accuracy.</span>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/selfie_segmentation/selfie_segmentation.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

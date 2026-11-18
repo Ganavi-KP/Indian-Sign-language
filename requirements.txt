@@ -1,0 +1,16 @@
+# Use Python 3.10.x for this project.
+Flask==3.1.3
+flask-cors==6.0.5
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+# These pins keep MediaPipe's JAX dependency compatible with TensorFlow 2.16.
+jax==0.4.28
+jaxlib==0.4.28
+ml-dtypes==0.3.2
+tensorflow==2.16.1
+pandas==2.3.3
+scikit-learn==1.7.2
+joblib==1.5.3
+deep-translator==1.11.4
+gTTS==2.5.4

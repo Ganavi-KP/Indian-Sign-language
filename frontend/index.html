@@ -1,0 +1,1439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISL Vision | Indian Sign Language Recognition & Translation System</title>
+    <meta name="description" content="An AI-powered Indian Sign Language recognition and translation system bridging communication through Artificial Intelligence and real-time computer vision.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Landing Page Stylesheet -->
+    <link rel="stylesheet" href="landing.css">
+</head>
+
+<body>
+
+    <!-- ==========================================================================
+         1. NAVIGATION BAR
+         ========================================================================== -->
+    <nav class="navbar" id="navbar" aria-label="Main Navigation">
+        <div class="container navbar-container">
+            <a href="#home" class="nav-brand" aria-label="ISL Vision Home">
+                <div class="nav-logo-wrap">
+                    <span class="nav-logo-icon">🤟</span>
+                </div>
+                <div class="nav-brand-title">
+                    ISL<span>Vision</span>
+                </div>
+            </a>
+
+            <!-- Desktop & Mobile Navigation Links -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About ISL</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#learn" class="nav-link">Learn ISL</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#videos" class="nav-link">Videos</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="camera.html" class="nav-cta-btn" aria-label="Open Camera recognition studio">
+                    <span>Open Camera</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+
+                <button class="nav-hamburger" id="navHamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==========================================================================
+         2. HERO SECTION
+         ========================================================================== -->
+    <section class="hero" id="home">
+        <div class="hero-glow-1"></div>
+        <div class="hero-glow-2"></div>
+        <div class="hero-grid-pattern"></div>
+
+        <div class="container hero-grid">
+            <!-- Left Side Content -->
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span>
+                    <span>INDIAN SIGN LANGUAGE</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Breaking Barriers with <br>
+                    <span class="text-gradient">Indian Sign Language</span>
+                </h1>
+
+                <div class="hero-highlight">
+                    Understand. Translate. Communicate.
+                </div>
+
+                <p class="hero-description">
+                    An Indian Sign Language recognition and translation system designed to bridge communication gaps between the Deaf and hearing communities through real-time computer vision and multilingual voice synthesis.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="camera.html" class="btn btn-primary btn-lg btn-glow">
+                        <span>Open Camera</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+
+                    <a href="#about" class="btn btn-secondary btn-lg">
+                        <span>Explore ISL ↓</span>
+                    </a>
+                </div>
+
+                <div class="hero-trust-badges">
+                    <div class="trust-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>45+ Trained ISL Signs</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>3 Indian Languages</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Zero-Latency Pipeline</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Live Gesture Detection</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side Interactive Hand Visual Composition -->
+            <div class="hero-visual-wrap">
+                <!-- Floating Detection Badges -->
+                
+
+                <div class="floating-chip chip-2">
+                    <div class="chip-icon">🙏</div>
+                    <div class="chip-text">
+                        <span class="chip-word">THANK YOU</span>
+                        <span class="chip-conf">99.1% Match</span>
+                    </div>
+                </div>
+
+                <div class="floating-chip chip-3">
+                    <div class="chip-icon">🤝</div>
+                    <div class="chip-text">
+                        <span class="chip-word">WELCOME</span>
+                        <span class="chip-conf">97.8% Match</span>
+                    </div>
+                </div>
+
+                <!-- Central Visual Card with Hand Landmark Points -->
+                <div class="hero-card-surface">
+                    <div class="scan-radar"></div>
+
+                    <div class="hero-card-header">
+                        <div class="live-badge">
+                            <span class="pulse-dot" style="background:#22c55e; box-shadow:0 0 8px #22c55e;"></span>
+                            <span>LIVE SCANNER</span>
+                        </div>
+                        <div class="model-badge">MediaPipe Hands </div>
+                    </div>
+
+                    <!-- Hand Landmark Graph SVG -->
+                    <div class="hand-landmark-graphic">
+                        <svg class="hand-svg" viewBox="0 0 240 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Skeleton Connecting Lines -->
+                            <g stroke="rgba(6, 182, 212, 0.45)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <!-- Palm / Wrist Base -->
+                                <path d="M120 250 L85 210 L100 170 L120 175 L140 170 L155 210 Z" fill="rgba(37, 99, 235, 0.12)"/>
+                                <!-- Thumb -->
+                                <path d="M85 210 L60 185 L45 155 L35 125"/>
+                                <!-- Index Finger -->
+                                <path d="M100 170 L95 125 L92 85 L90 45"/>
+                                <!-- Middle Finger -->
+                                <path d="M120 175 L120 115 L120 70 L120 30"/>
+                                <!-- Ring Finger -->
+                                <path d="M140 170 L145 120 L148 78 L150 48"/>
+                                <!-- Pinky Finger -->
+                                <path d="M155 210 L170 170 L180 135 L190 100"/>
+                            </g>
+
+                            <!-- Cyber Glow Nodes / Landmarks (21 points) -->
+                            <!-- Wrist -->
+                            <circle class="landmark-node" cx="120" cy="250" r="5" fill="#38bdf8"/>
+                            <!-- Thumb Nodes -->
+                            <circle class="landmark-node" cx="85" cy="210" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="60" cy="185" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="45" cy="155" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="35" cy="125" r="5" fill="#22d3ee"/>
+                            <!-- Index Nodes -->
+                            <circle class="landmark-node" cx="100" cy="170" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="95" cy="125" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="92" cy="85" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="90" cy="45" r="5.5" fill="#38bdf8"/>
+                            <!-- Middle Nodes -->
+                            <circle class="landmark-node" cx="120" cy="175" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="120" cy="115" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="120" cy="70" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="120" cy="30" r="5.5" fill="#38bdf8"/>
+                            <!-- Ring Nodes -->
+                            <circle class="landmark-node" cx="140" cy="170" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="145" cy="120" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="148" cy="78" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="150" cy="48" r="5.5" fill="#38bdf8"/>
+                            <!-- Pinky Nodes -->
+                            <circle class="landmark-node" cx="155" cy="210" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="170" cy="170" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="180" cy="135" r="4.5" fill="#06b6d4"/>
+                            <circle class="landmark-node" cx="190" cy="100" r="5" fill="#22d3ee"/>
+                        </svg>
+                    </div>
+
+                    <div class="hero-card-footer">
+                        <div>
+                            <div class="detection-output-label">Recognized Gesture</div>
+                            <div class="detection-output-val">HELLO (ನಮಸ್ಕಾರ / नमस्ते)</div>
+                        </div>
+                        <div style="text-align:right;">
+                            <div class="detection-output-label">Latency</div>
+                            <div style="font-size:0.9rem; color:#4ade80; font-weight:700;">~75 ms</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         3. QUICK STATISTICS SECTION
+         ========================================================================== -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <!-- Stat 1 -->
+                <div class="stat-card">
+                    <div class="stat-icon-wrap">✋</div>
+                    <div class="stat-number" data-target="45" data-suffix="+">0</div>
+                    <div class="stat-label">Recognized ISL Gestures</div>
+                    <div class="stat-subtext">Covers daily greetings, emergency & phrases</div>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="stat-card">
+                    <div class="stat-icon-wrap">🌐</div>
+                    <div class="stat-number" data-target="3" data-suffix="">0</div>
+                    <div class="stat-label">Language Outputs</div>
+                    <div class="stat-subtext">English, Kannada & Hindi Voice Audio</div>
+                </div>
+
+               
+                <!-- Stat 3 -->
+                <div class="stat-card">
+                    <div class="stat-icon-wrap">⚡</div>
+                    <div class="stat-number" data-target="5 Sec">5 Sec</div>
+                    <div class="stat-label">Fast Recognition</div>
+                    <div class="stat-subtext">Recognizes trained hand gestures in real time within 5 Sec</div>
+                </div>
+
+                 <!-- Stat 4 -->
+                <div class="stat-card">
+                    <div class="stat-icon-wrap">⚡</div>
+                    <div class="stat-number" data-target="Real-Time">Real-Time</div>
+                    <div class="stat-label">Gesture Detection</div>
+                    <div class="stat-subtext">Continuous ultra-low latency frame analysis</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         4. ABOUT INDIAN SIGN LANGUAGE
+         ========================================================================== -->
+    <section class="section section-white" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Left Visual Banner -->
+                <div class="about-visual">
+                    <div class="about-image-card">
+                        <!-- High Fidelity Vector Illustration of ISL Communication -->
+                        <svg class="about-banner-img" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="600" height="500" fill="#0f172a"/>
+                            <circle cx="300" cy="200" r="180" fill="url(#aboutGrad)" opacity="0.2"/>
+                            <!-- Background Tech Grid -->
+                            <path d="M50 100 H550 M50 200 H550 M50 300 H550 M50 400 H550" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+                            <path d="M150 50 V450 M300 50 V450 M450 50 V450" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+                            <!-- Stylized Hands in Sign Gestures -->
+                            <g transform="translate(180, 110)">
+                                <!-- Sign Silhouette 1 -->
+                                <path d="M40 180 C20 120 50 60 90 40 C110 30 130 50 130 70 C130 90 110 110 100 130 C130 110 160 120 170 140 C180 160 160 190 140 210 L120 260 L30 240 Z" fill="#2563eb" opacity="0.85"/>
+                                <!-- Keypoints on gesture -->
+                                <circle cx="90" cy="40" r="7" fill="#38bdf8"/>
+                                <circle cx="130" cy="70" r="6" fill="#06b6d4"/>
+                                <circle cx="170" cy="140" r="6" fill="#06b6d4"/>
+                                <circle cx="140" cy="210" r="7" fill="#38bdf8"/>
+                                <circle cx="40" cy="180" r="6" fill="#60a5fa"/>
+                                <path d="M90 40 L130 70 L170 140 L140 210 L40 180 Z" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 4"/>
+                            </g>
+                            <!-- Text Banner Overlay Inside Graphic -->
+                            <text x="300" y="420" text-anchor="middle" fill="#ffffff" font-family="'Poppins', sans-serif" font-weight="700" font-size="20">Indian Sign Language (ISL) Vision</text>
+                            <defs>
+                                <radialGradient id="aboutGrad" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5">
+                                    <stop offset="0%" stop-color="#06b6d4"/>
+                                    <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+                                </radialGradient>
+                            </defs>
+                        </svg>
+
+                        <div class="about-floating-badge">
+                            <div class="about-badge-icon">🇮🇳</div>
+                            <div>
+                                <div class="about-badge-title">Official ISL Standards</div>
+                                <div class="about-badge-desc">Aligned with Indian Sign Language Research & Training Centre (ISLRTC) conventions.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Information Content -->
+                <div class="about-content">
+                    <div class="section-badge">
+                        Learn • Understand • Communicate
+                    </div>
+
+                    <h2 class="section-title">
+                        What is <span class="text-gradient">Indian Sign Language?</span>
+                    </h2>
+
+                    <p class="section-description" style="margin-bottom: 24px;">
+                        Indian Sign Language (ISL) is a rich visual-spatial language used by the Deaf and hard-of-hearing communities across India. It enables expressive communication through precise hand gestures, facial expressions, body movements and visual grammar.
+                    </p>
+
+                    <!-- 4 Info Cards -->
+                    <div class="about-pillars">
+                        <div class="pillar-card">
+                            <div class="pillar-icon">👁️</div>
+                            <h3 class="pillar-title">Visual Language</h3>
+                            <p class="pillar-text">Complete linguistic communication through visual gestures, spatial orientation, and manual hand shapes.</p>
+                        </div>
+
+                        <div class="pillar-card">
+                            <div class="pillar-icon">✨</div>
+                            <h3 class="pillar-title">Expression</h3>
+                            <p class="pillar-text">Dynamic hand movements seamlessly synchronized with facial expressions to convey tone and emotion.</p>
+                        </div>
+
+                        <div class="pillar-card">
+                            <div class="pillar-icon">👥</div>
+                            <h3 class="pillar-title">Community</h3>
+                            <p class="pillar-text">The mother tongue uniting millions of Deaf individuals and educators across diverse Indian regions.</p>
+                        </div>
+
+                        <div class="pillar-card">
+                            <div class="pillar-icon">🌱</div>
+                            <h3 class="pillar-title">Accessibility</h3>
+                            <p class="pillar-text">Fosters inclusive equality in classrooms, healthcare, workplaces, and public citizen services.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         5. WHY THIS PROJECT?
+         ========================================================================== -->
+    <section class="section section-light" id="why-project">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Bridging the Gap</div>
+                <h2 class="section-title">Why <span class="text-gradient">ISL Vision?</span></h2>
+                <p class="section-description">
+                    Over 18 million Deaf and hard-of-hearing individuals in India face daily communication hurdles. Here is how modern technology transforms the landscape.
+                </p>
+            </div>
+
+            <div class="why-grid">
+                <!-- Problem Card 1 -->
+                <div class="why-card">
+                    <div class="why-card-glow"></div>
+                    <div class="why-card-icon icon-gap">🗣️</div>
+                    <h3 class="why-card-title">Communication Gap</h3>
+                    <p class="why-card-text">
+                        A significant majority of hearing individuals have never had the opportunity to learn Indian Sign Language, creating frustrating daily barriers when interacting with Deaf people.
+                    </p>
+                    <div class="why-card-tag">The Social Challenge</div>
+                </div>
+
+                <!-- Problem Card 2 -->
+                <div class="why-card">
+                    <div class="why-card-glow"></div>
+                    <div class="why-card-icon icon-access">🏥</div>
+                    <h3 class="why-card-title">Limited Accessibility</h3>
+                    <p class="why-card-text">
+                        Critical communication hurdles frequently arise in classrooms, hospitals, government offices, transport hubs, and professional workplaces where certified human interpreters are unavailable.
+                    </p>
+                    <div class="why-card-tag">The Institutional Barrier</div>
+                </div>
+
+                <!-- Solution Card 3 -->
+                <div class="why-card">
+                    <div class="why-card-glow"></div>
+                    <div class="why-card-icon icon-solution">🤖</div>
+                    <h3 class="why-card-title">AI-Powered Solution</h3>
+                    <p class="why-card-text">
+                        ISL Vision uses real-time computer vision and machine learning to capture gestures through any standard webcam, translating them instantly into text and spoken regional languages.
+                    </p>
+                    <div class="why-card-tag" style="background:#dbeafe; color:#1d4ed8;">The Intelligent Bridge</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. HOW IT WORKS
+         ========================================================================== -->
+    <section class="section section-white" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Intelligent Pipeline</div>
+                <h2 class="section-title">How <span class="text-gradient">ISL Vision Works</span></h2>
+                <p class="section-description">
+                    From webcam video capture to real-time speech generation in less than 100 milliseconds through an optimized computer vision pipeline.
+                </p>
+            </div>
+
+            <div class="pipeline-grid">
+                <!-- Step 01 -->
+                <div class="pipeline-step">
+                    <div class="step-number">01</div>
+                    <div class="step-icon-wrap">📷</div>
+                    <h3 class="step-title">Camera Input</h3>
+                    <p class="step-text">The user performs an ISL gesture in front of any standard laptop or mobile camera.</p>
+                    <div class="pipeline-connector">→</div>
+                </div>
+
+                <!-- Step 02 -->
+                <div class="pipeline-step">
+                    <div class="step-number">02</div>
+                    <div class="step-icon-wrap">🖐️</div>
+                    <h3 class="step-title">Hand Detection</h3>
+                    <p class="step-text">MediaPipe locates the hand in real-time and extracts 21 three-dimensional spatial coordinates.</p>
+                    <div class="pipeline-connector">→</div>
+                </div>
+
+               <!-- Step 03 -->
+                <div class="pipeline-step">
+                    <div class="step-number">03</div>
+                    <div class="step-icon-wrap">🏷️</div>
+                    <h3 class="step-title">Feature Preprocessing</h3>
+                    <p class="step-text">Convert the extracted  hand landmarks into numerical values and prepares them for ANN classification</p>
+                    <div class="pipeline-connector">→</div>
+                </div>
+
+
+                <!-- Step 04 -->
+                <div class="pipeline-step">
+                    <div class="step-number">04</div>
+                    <div class="step-icon-wrap">🏷️</div>
+                    <h3 class="step-title">Sign Classification</h3>
+                    <p class="step-text">The gesture is reliably mapped to the corresponding ISL word with high confidence scoring.</p>
+                    <div class="pipeline-connector">→</div>
+                </div>
+
+                <!-- Step 05 -->
+                <div class="pipeline-step">
+                    <div class="step-number">05</div>
+                    <div class="step-icon-wrap">🌐</div>
+                    <h3 class="step-title">Translation</h3>
+                    <p class="step-text">The sign is instantly localized into English, Hindi (हिंदी), and Kannada (ಕನ್ನಡ) scripts.</p>
+                    <div class="pipeline-connector">→</div>
+                </div>
+
+                <!-- Step 06 -->
+                <div class="pipeline-step">
+                    <div class="step-number">06</div>
+                    <div class="step-icon-wrap">🔊</div>
+                    <h3 class="step-title">Speech Output</h3>
+                    <p class="step-text">Text-to-speech audio engines synthesize natural voice outputs in the chosen Indian language.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         7. TECHNOLOGY SECTION
+         ========================================================================== -->
+    <section class="section section-dark" id="technology">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Architecture Stack</div>
+                <h2 class="section-title">Powered by <span class="text-gradient-cyan">Modern Technology</span></h2>
+                <p class="section-description">
+                    Combining cutting-edge artificial intelligence, robust backend services, and responsive web technologies for seamless performance.
+                </p>
+            </div>
+
+            <div class="tech-grid">
+                <!-- Tech 1 -->
+                <div class="tech-card">
+                    <div class="tech-icon-box">🐍</div>
+                    <div class="tech-info">
+                        <div class="tech-name">Python</div>
+                        <div class="tech-desc">Core programming engine powering model inference and data processing.</div>
+                    </div>
+                </div>
+
+                <!-- Tech 2 -->
+                <div class="tech-card">
+                    <div class="tech-icon-box">⚡</div>
+                    <div class="tech-info">
+                        <div class="tech-name">Flask</div>
+                        <div class="tech-desc">High-performance REST API backend with multithreaded frame handling.</div>
+                    </div>
+                </div>
+
+                <!-- Tech 3 -->
+                <div class="tech-card">
+                    <div class="tech-icon-box">🧠</div>
+                    <div class="tech-info">
+                        <div class="tech-name">TensorFlow / Keras</div>
+                        <div class="tech-desc">Deep neural network trained on thousands of extracted ISL hand landmark frames.</div>
+                    </div>
+                </div>
+
+                <!-- Tech 4 -->
+                <div class="tech-card">
+                    <div class="tech-icon-box">🖐️</div>
+                    <div class="tech-info">
+                        <div class="tech-name">Google MediaPipe</div>
+                        <div class="tech-desc">State-of-the-art 21-point hand landmark tracking at 30+ frames per second.</div>
+                    </div>
+                </div>
+
+                <!-- Tech 5 -->
+                <div class="tech-card">
+                    <div class="tech-icon-box">👁️</div>
+                    <div class="tech-info">
+                        <div class="tech-name">OpenCV</div>
+                        <div class="tech-desc">Computer vision image preprocessing, color conversion, and scaling.</div>
+                    </div>
+                </div>
+
+                <!-- Tech 6 -->
+                <div class="tech-card">
+                    <div class="tech-icon-box">🌐</div>
+                    <div class="tech-info">
+                        <div class="tech-name">Deep Translator & gTTS</div>
+                        <div class="tech-desc">Multilingual sentence localization and dynamic audio speech synthesis.</div>
+                    </div>
+                </div>
+
+                <!-- Tech 7 -->
+                <div class="tech-card">
+                    <div class="tech-icon-box">💻</div>
+                    <div class="tech-info">
+                        <div class="tech-name">HTML5 & WebRTC</div>
+                        <div class="tech-desc">Hardware-accelerated camera video streaming with responsive layout.</div>
+                    </div>
+                </div>
+
+                <!-- Tech 8 -->
+                <div class="tech-card">
+                    <div class="tech-icon-box">🎨</div>
+                    <div class="tech-info">
+                        <div class="tech-name">Modern CSS3</div>
+                        <div class="tech-desc">Glassmorphism aesthetics, fluid typography, and micro-interactions.</div>
+                    </div>
+                </div>
+
+                <!-- Tech 9 -->
+                <div class="tech-card">
+                    <div class="tech-icon-box">⚡</div>
+                    <div class="tech-info">
+                        <div class="tech-name">Asynchronous JS</div>
+                        <div class="tech-desc">Low-overhead canvas frame capture and persistent background polling.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         8. LEARN INDIAN SIGN LANGUAGE (GESTURE CARDS)
+         ========================================================================== -->
+    <section class="section section-light" id="learn">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Interactive Dictionary</div>
+                <h2 class="section-title">Start <span class="text-gradient">Learning ISL</span></h2>
+                <p class="section-description">
+                    Explore everyday Indian Sign Language signs before testing them with the live camera. Hover over any sign card to inspect the hand geometry.
+                </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="learn-filter-tabs">
+                <button class="filter-tab active" data-filter="all">All Signs</button>
+                <button class="filter-tab" data-filter="greetings">Greetings</button>
+                <button class="filter-tab" data-filter="courtesy">Courtesy</button>
+                <button class="filter-tab" data-filter="daily">Daily Needs</button>
+                <button class="filter-tab" data-filter="questions">Phrases</button>
+            </div>
+
+            <!-- Gesture Cards Grid -->
+            <div class="gesture-grid">
+                <!-- Sign 1: HELLO -->
+                <div class="gesture-card" data-category="greetings">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Greeting</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#e0f2fe"/>
+                            <path d="M40 75 L40 50 C40 45 45 42 50 42 C55 42 60 45 60 50 L60 75" fill="#2563eb"/>
+                            <path d="M30 65 L30 45 C30 40 35 37 40 37 L40 65" fill="#3b82f6"/>
+                            <path d="M60 65 L60 45 C60 40 65 37 70 37 L70 65" fill="#3b82f6"/>
+                            <path d="M50 42 L50 30 C50 25 55 22 60 22 C65 22 70 25 70 30 L70 50" fill="#1d4ed8"/>
+                            <path d="M25 35 Q35 25 45 35" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word">
+                            <span>HELLO</span>
+                            <span style="font-size:1rem;">👋</span>
+                        </div>
+                        <p class="gesture-desc">Raise open hand near temple or head and move gently outward in a welcoming wave.</p>
+                        <div class="gesture-actions">
+                            <span class="badge-sign-type">One-Handed</span>
+                            <a href="camera.html" class="try-sign-btn">Try in Camera →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sign 2: THANK YOU -->
+                <div class="gesture-card" data-category="courtesy">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Courtesy</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#fef3c7"/>
+                            <path d="M35 70 L65 70 L65 50 C65 40 55 35 50 35 C45 35 35 40 35 50 Z" fill="#d97706"/>
+                            <path d="M50 35 L50 22 C50 18 54 15 58 15 C62 15 66 18 66 22 L66 45" fill="#b45309"/>
+                            <path d="M50 82 Q70 82 85 70" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 3"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word">
+                            <span>THANK YOU</span>
+                            <span style="font-size:1rem;">🙏</span>
+                        </div>
+                        <p class="gesture-desc">Touch fingertips lightly to your chin or chest and extend open palm gently forward towards the person.</p>
+                        <div class="gesture-actions">
+                            <span class="badge-sign-type">Chest to Front</span>
+                            <a href="camera.html" class="try-sign-btn">Try in Camera →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sign 3: WELCOME -->
+                <div class="gesture-card" data-category="greetings">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Greeting</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#dcfce7"/>
+                            <path d="M25 60 C35 50 45 60 55 60 L60 80 L30 80 Z" fill="#16a34a"/>
+                            <path d="M75 60 C65 50 55 60 45 60 L40 80 L70 80 Z" fill="#22c55e"/>
+                            <path d="M30 40 Q50 30 70 40" stroke="#15803d" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word">
+                            <span>WELCOME</span>
+                            <span style="font-size:1rem;">🤝</span>
+                        </div>
+                        <p class="gesture-desc">Both hands open with palms turned upward, moving inwards toward the body in an embracing gesture.</p>
+                        <div class="gesture-actions">
+                            <span class="badge-sign-type">Two-Handed</span>
+                            <a href="camera.html" class="try-sign-btn">Try in Camera →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sign 4: SORRY -->
+                <div class="gesture-card" data-category="courtesy">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Courtesy</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#fee2e2"/>
+                            <circle cx="50" cy="50" r="22" fill="#ef4444"/>
+                            <path d="M50 20 A30 30 0 1 1 30 70" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word">
+                            <span>SORRY</span>
+                            <span style="font-size:1rem;">😔</span>
+                        </div>
+                        <p class="gesture-desc">Form a loose fist with the dominant hand and rub gently in small clockwise circles over the heart.</p>
+                        <div class="gesture-actions">
+                            <span class="badge-sign-type">Circular Chest Motion</span>
+                            <a href="camera.html" class="try-sign-btn">Try in Camera →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sign 5: PLEASE -->
+                <div class="gesture-card" data-category="courtesy">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Courtesy</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#f3e8ff"/>
+                            <rect x="35" y="30" width="30" height="40" rx="10" fill="#9333ea"/>
+                            <path d="M30 40 Q50 25 70 40" stroke="#7e22ce" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word">
+                            <span>PLEASE</span>
+                            <span style="font-size:1rem;">🙏</span>
+                        </div>
+                        <p class="gesture-desc">Place flat open palm gently on the chest and stroke in a calm circular soothing motion.</p>
+                        <div class="gesture-actions">
+                            <span class="badge-sign-type">Flat Palm Motion</span>
+                            <a href="camera.html" class="try-sign-btn">Try in Camera →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sign 6: HELP ME -->
+                <div class="gesture-card" data-category="daily">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Daily Needs</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#e0e7ff"/>
+                            <rect x="25" y="65" width="50" height="12" rx="4" fill="#4338ca"/>
+                            <circle cx="50" cy="45" r="16" fill="#6366f1"/>
+                            <path d="M50 20 L50 32 M45 25 L50 20 L55 25" stroke="#4f46e5" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word">
+                            <span>HELP ME</span>
+                            <span style="font-size:1rem;">🆘</span>
+                        </div>
+                        <p class="gesture-desc">Place closed fist with thumbs-up onto the flat open palm of the non-dominant hand and lift upwards together.</p>
+                        <div class="gesture-actions">
+                            <span class="badge-sign-type">Support Lift</span>
+                            <a href="camera.html" class="try-sign-btn">Try in Camera →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sign 7: GOOD -->
+                <div class="gesture-card" data-category="greetings">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Greeting</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#ccfbf1"/>
+                            <path d="M40 70 L60 70 L60 50 C60 45 55 42 50 42 L40 50 Z" fill="#0d9488"/>
+                            <path d="M50 42 L50 25 C50 20 55 18 60 18 C65 18 70 20 70 25 L70 50" fill="#14b8a6"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word">
+                            <span>GOOD</span>
+                            <span style="font-size:1rem;">👍</span>
+                        </div>
+                        <p class="gesture-desc">Touch fingertips to chin and bring hand down into the other open palm, or perform affirmative thumbs-up.</p>
+                        <div class="gesture-actions">
+                            <span class="badge-sign-type">Affirmative</span>
+                            <a href="camera.html" class="try-sign-btn">Try in Camera →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sign 8: MORNING -->
+                <div class="gesture-card" data-category="greetings">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Greeting</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#ffedd5"/>
+                            <line x1="20" y1="70" x2="80" y2="70" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="50" cy="70" r="18" fill="#f97316"/>
+                            <path d="M50 40 L50 30 M30 50 L22 44 M70 50 L78 44" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word">
+                            <span>MORNING</span>
+                            <span style="font-size:1rem;">🌅</span>
+                        </div>
+                        <p class="gesture-desc">Non-dominant arm represents the horizon; dominant hand rises from beneath simulating the rising sun.</p>
+                        <div class="gesture-actions">
+                            <span class="badge-sign-type">Horizon Rise</span>
+                            <a href="camera.html" class="try-sign-btn">Try in Camera →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Extra Signs from 21 Trained Model Labels (Initially Collapsed) -->
+                <div class="gesture-card extra-sign" data-category="daily" style="display:none;">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Daily Needs</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#fef9c3"/>
+                            <path d="M45 40 Q50 25 55 40 L52 70 L48 70 Z" fill="#ca8a04"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word"><span>FOOD</span><span>🍲</span></div>
+                        <p class="gesture-desc">Bring flattened fingertips repeatedly towards mouth indicating eating food.</p>
+                        <div class="gesture-actions"><span class="badge-sign-type">Eating Action</span><a href="camera.html" class="try-sign-btn">Try in Camera →</a></div>
+                    </div>
+                </div>
+
+                <div class="gesture-card extra-sign" data-category="questions" style="display:none;">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Phrases</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#e0f2fe"/>
+                            <path d="M35 50 Q50 35 65 50" stroke="#0284c7" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word"><span>HOW ARE YOU</span><span>❓</span></div>
+                        <p class="gesture-desc">Curved hands held together rotating outwards accompanied by an inquisitive expression.</p>
+                        <div class="gesture-actions"><span class="badge-sign-type">Inquiry</span><a href="camera.html" class="try-sign-btn">Try in Camera →</a></div>
+                    </div>
+                </div>
+
+                <div class="gesture-card extra-sign" data-category="greetings" style="display:none;">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Greeting</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#e0f7fa"/>
+                            <path d="M40 70 L60 70 L60 40 L40 40 Z" fill="#00838f"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word"><span>FINE</span><span>👌</span></div>
+                        <p class="gesture-desc">Thumb touches index finger in an OK ring gesture, lightly tapped towards chest.</p>
+                        <div class="gesture-actions"><span class="badge-sign-type">Affirmative</span><a href="camera.html" class="try-sign-btn">Try in Camera →</a></div>
+                    </div>
+                </div>
+
+                <div class="gesture-card extra-sign" data-category="greetings" style="display:none;">
+                    <div class="gesture-img-wrap">
+                        <span class="gesture-tag">Greeting</span>
+                        <svg class="gesture-svg" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" fill="#fff7ed"/>
+                            <circle cx="50" cy="40" r="15" fill="#f97316"/>
+                        </svg>
+                    </div>
+                    <div class="gesture-content">
+                        <div class="gesture-word"><span>AFTERNOON</span><span>☀️</span></div>
+                        <p class="gesture-desc">Arm rests straight upwards indicating midday sun overhead in the sky.</p>
+                        <div class="gesture-actions"><span class="badge-sign-type">Midday Sun</span><a href="camera.html" class="try-sign-btn">Try in Camera →</a></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Explore More Signs Toggle -->
+            <div class="explore-more-wrap">
+                <button class="btn btn-outline-primary btn-lg" id="exploreMoreSignsBtn">
+                    Explore More Signs (13 More) →
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         9. ISL IMAGE GALLERY (MASONRY & LIGHTBOX)
+         ========================================================================== -->
+    <section class="section section-white" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Visual Showcase</div>
+                <h2 class="section-title">Indian Sign Language <span class="text-gradient">in Action</span></h2>
+                <p class="section-description">
+                    "Explore gestures, expressions and moments that make visual communication powerful."
+                </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="gallery-filter-tabs">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="basic">Basic Signs</button>
+                <button class="filter-tab" data-filter="communication">Communication</button>
+                <button class="filter-tab" data-filter="learning">Learning</button>
+                <button class="filter-tab" data-filter="community">Community</button>
+                <button class="filter-tab" data-filter="technology">Technology</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-card" data-category="basic" data-title="Two-Handed Greeting Sign" data-desc="A student gracefully demonstrates the traditional Namaste sign in Indian Sign Language.">
+                    <svg class="gallery-card-img" viewBox="0 0 400 300" fill="none">
+                        <rect width="400" height="300" fill="#1e3a8a"/>
+                        <circle cx="200" cy="140" r="90" fill="#3b82f6" opacity="0.4"/>
+                        <path d="M160 210 L195 100 L205 100 L240 210 Z" fill="#60a5fa"/>
+                        <circle cx="200" cy="100" r="14" fill="#93c5fd"/>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-category-badge">Basic Signs</span>
+                        <h4 class="gallery-card-title">Traditional Greeting</h4>
+                    </div>
+                    <div class="gallery-zoom-icon">🔍</div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="gallery-card" data-category="technology" data-title="Real-Time MediaPipe Hand Mesh" data-desc="Computer vision system tracking 21 hand joints under varying lighting conditions.">
+                    <svg class="gallery-card-img" viewBox="0 0 400 300" fill="none">
+                        <rect width="400" height="300" fill="#0f172a"/>
+                        <path d="M120 230 L160 170 L200 120 L220 80 M160 170 L200 160 L240 140" stroke="#06b6d4" stroke-width="3"/>
+                        <circle cx="120" cy="230" r="6" fill="#38bdf8"/>
+                        <circle cx="160" cy="170" r="6" fill="#38bdf8"/>
+                        <circle cx="200" cy="120" r="6" fill="#38bdf8"/>
+                        <circle cx="220" cy="80" r="7" fill="#22d3ee"/>
+                        <circle cx="200" cy="160" r="6" fill="#38bdf8"/>
+                        <circle cx="240" cy="140" r="7" fill="#22d3ee"/>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-category-badge">Technology</span>
+                        <h4 class="gallery-card-title">AI Landmark Extraction</h4>
+                    </div>
+                    <div class="gallery-zoom-icon">🔍</div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="gallery-card" data-category="learning" data-title="Inclusive Classroom Education" data-desc="Deaf and hearing students collaborating together using visual communication aids.">
+                    <svg class="gallery-card-img" viewBox="0 0 400 300" fill="none">
+                        <rect width="400" height="300" fill="#065f46"/>
+                        <rect x="80" y="60" width="240" height="150" rx="8" fill="#047857"/>
+                        <circle cx="150" cy="230" r="30" fill="#34d399"/>
+                        <circle cx="250" cy="230" r="30" fill="#6ee7b7"/>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-category-badge">Learning</span>
+                        <h4 class="gallery-card-title">Inclusive Education</h4>
+                    </div>
+                    <div class="gallery-zoom-icon">🔍</div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="gallery-card" data-category="communication" data-title="Expressive Daily Conversation" data-desc="Facial expressions and manual signs working in unison to convey nuanced human stories.">
+                    <svg class="gallery-card-img" viewBox="0 0 400 300" fill="none">
+                        <rect width="400" height="300" fill="#7c2d12"/>
+                        <circle cx="200" cy="150" r="75" fill="#ea580c" opacity="0.6"/>
+                        <path d="M140 180 Q200 130 260 180" stroke="#fed7aa" stroke-width="4" stroke-linecap="round"/>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-category-badge">Communication</span>
+                        <h4 class="gallery-card-title">Expressive Storytelling</h4>
+                    </div>
+                    <div class="gallery-zoom-icon">🔍</div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="gallery-card" data-category="community" data-title="National Deaf Day Celebration" data-desc="Community members gathering to share culture, advocacy, and collaborative progress across India.">
+                    <svg class="gallery-card-img" viewBox="0 0 400 300" fill="none">
+                        <rect width="400" height="300" fill="#581c87"/>
+                        <circle cx="130" cy="150" r="45" fill="#a855f7"/>
+                        <circle cx="200" cy="140" r="50" fill="#c084fc"/>
+                        <circle cx="270" cy="150" r="45" fill="#a855f7"/>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-category-badge">Community</span>
+                        <h4 class="gallery-card-title">Community Unity</h4>
+                    </div>
+                    <div class="gallery-zoom-icon">🔍</div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="gallery-card" data-category="basic" data-title="Fingerspelling Alphabets" data-desc="Two-handed alphabet configuration unique to the Indian Sign Language framework.">
+                    <svg class="gallery-card-img" viewBox="0 0 400 300" fill="none">
+                        <rect width="400" height="300" fill="#1e293b"/>
+                        <text x="200" y="160" text-anchor="middle" fill="#38bdf8" font-family="'Poppins', sans-serif" font-weight="800" font-size="48">A B C</text>
+                        <path d="M120 200 H280" stroke="#06b6d4" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-category-badge">Basic Signs</span>
+                        <h4 class="gallery-card-title">ISL Fingerspelling</h4>
+                    </div>
+                    <div class="gallery-zoom-icon">🔍</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         10. ISL EDUCATIONAL VIDEOS
+         ========================================================================== -->
+    <section class="section section-light" id="videos">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Video Tutorials</div>
+                <h2 class="section-title">Learn ISL <span class="text-gradient">Through Videos</span></h2>
+                <p class="section-description">
+                    Master key signs with high-definition visual lessons designed by certified accessibility advocates.
+                </p>
+            </div>
+
+            <div class="videos-grid">
+                <!-- Video 1: JPV-vboWfhY -->
+                <div class="video-card" 
+                     data-video-id="JPV-vboWfhY" 
+                     data-youtube-url="https://www.youtube.com/watch?v=JPV-vboWfhY&list=PLxYMaKXKMMcMgg4f47WkG7AM0bb3AyjTi" 
+                     data-channel="Indian Sign Language 101" 
+                     data-title="Indian Sign Language 101 - Introduction" 
+                     data-desc="Foundational introduction to Indian Sign Language, the signing space box, and visual communication principles." 
+                     data-duration="3:45">
+                    <div class="video-thumb-wrap">
+                        <div class="video-yt-badge"><span class="yt-dot"></span> ISL 101 • Introduction</div>
+                        <img class="video-thumb-img" src="https://img.youtube.com/vi/JPV-vboWfhY/hqdefault.jpg" alt="Indian Sign Language 101 - Introduction" loading="lazy">
+                        <div class="video-play-btn">▶</div>
+                        <span class="video-duration-badge">3:45</span>
+                    </div>
+                    <div class="video-content">
+                        <h3 class="video-title">Indian Sign Language 101 - Introduction</h3>
+                        <p class="video-desc">Overview of ISL fundamentals, spatial gesture boundaries, and essential rules for visual communication.</p>
+                        <div class="video-meta">
+                            <span>ISL 101 Series</span>
+                            <span style="color:var(--color-primary); font-weight:600;">Play Video ▶</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 2: qcdivQfA41Y -->
+                <div class="video-card" 
+                     data-video-id="qcdivQfA41Y" 
+                     data-youtube-url="https://www.youtube.com/watch?v=qcdivQfA41Y" 
+                     data-channel="Indian Sign Language 101" 
+                     data-title="Indian Sign Language 101 - Alphabet (A-Z)" 
+                     data-desc="Complete step-by-step tutorial on signing the alphabet letters with proper finger positioning and posture." 
+                     data-duration="5:20">
+                    <div class="video-thumb-wrap">
+                        <div class="video-yt-badge"><span class="yt-dot"></span> ISL 101 • Alphabet</div>
+                        <img class="video-thumb-img" src="https://img.youtube.com/vi/qcdivQfA41Y/hqdefault.jpg" alt="Indian Sign Language 101 - Alphabet" loading="lazy">
+                        <div class="video-play-btn">▶</div>
+                        <span class="video-duration-badge">5:20</span>
+                    </div>
+                    <div class="video-content">
+                        <h3 class="video-title">Indian Sign Language 101 - Alphabet (A-Z)</h3>
+                        <p class="video-desc">Master fingerspelling every letter from A through Z within the signing box from head to chest.</p>
+                        <div class="video-meta">
+                            <span>Alphabet Mastery</span>
+                            <span style="color:var(--color-primary); font-weight:600;">Play Video ▶</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 3: n42ohSmbAFI -->
+                <div class="video-card" 
+                     data-video-id="n42ohSmbAFI" 
+                     data-youtube-url="https://www.youtube.com/watch?v=n42ohSmbAFI&list=PLFjydPMg4DapfRTBMokl09Ht-fhMOAYf6&index=2" 
+                     data-channel="ISLRTC Official Course" 
+                     data-title="Module 1.1: Manners and Etiquettes in ISL" 
+                     data-desc="Social etiquette, maintaining eye contact, gaining attention respectfully, and cultural norms in Deaf communication." 
+                     data-duration="4:12">
+                    <div class="video-thumb-wrap">
+                        <div class="video-yt-badge"><span class="yt-dot"></span> ISLRTC • Module 1.1</div>
+                        <img class="video-thumb-img" src="https://img.youtube.com/vi/n42ohSmbAFI/hqdefault.jpg" alt="Module 1.1: Manners and Etiquettes in ISL" loading="lazy">
+                        <div class="video-play-btn">▶</div>
+                        <span class="video-duration-badge">4:12</span>
+                    </div>
+                    <div class="video-content">
+                        <h3 class="video-title">Module 1.1: Manners & Etiquette in ISL</h3>
+                        <p class="video-desc">Learn respectful communication norms, getting attention politely, and cultural ethics in Deaf interactions.</p>
+                        <div class="video-meta">
+                            <span>ISLRTC Official</span>
+                            <span style="color:var(--color-primary); font-weight:600;">Play Video ▶</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 4: neE5Fg4FVtA -->
+                <div class="video-card" 
+                     data-video-id="neE5Fg4FVtA" 
+                     data-youtube-url="https://www.youtube.com/watch?v=neE5Fg4FVtA&list=PLFjydPMg4DapfRTBMokl09Ht-fhMOAYf6&index=4" 
+                     data-channel="ISLRTC Official Course" 
+                     data-title="Module 1.3: Polite Useful Everyday Phrases" 
+                     data-desc="Essential conversational courtesies in Indian Sign Language including Thank You, Excuse Me, and Welcome." 
+                     data-duration="6:05">
+                    <div class="video-thumb-wrap">
+                        <div class="video-yt-badge"><span class="yt-dot"></span> ISLRTC • Module 1.3</div>
+                        <img class="video-thumb-img" src="https://img.youtube.com/vi/neE5Fg4FVtA/hqdefault.jpg" alt="Module 1.3: Polite Useful Everyday Phrases" loading="lazy">
+                        <div class="video-play-btn">▶</div>
+                        <span class="video-duration-badge">6:05</span>
+                    </div>
+                    <div class="video-content">
+                        <h3 class="video-title">Module 1.3: Polite Useful Everyday Phrases</h3>
+                        <p class="video-desc">Core daily courtesies including Thank You, Excuse Me, Sorry, and Welcome with natural expressions.</p>
+                        <div class="video-meta">
+                            <span>Conversational Phrases</span>
+                            <span style="color:var(--color-primary); font-weight:600;">Play Video ▶</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 5: 0emXzSDO61U -->
+                <div class="video-card" 
+                     data-video-id="0emXzSDO61U" 
+                     data-youtube-url="https://www.youtube.com/watch?v=0emXzSDO61U&list=PLFjydPMg4DapfRTBMokl09Ht-fhMOAYf6&index=6" 
+                     data-channel="ISLRTC Official Course" 
+                     data-title="Module 2.1: Manual Alphabet & Fingerspelling" 
+                     data-desc="Comprehensive training on the two-handed ISL manual alphabet with word spelling demonstrations (Cat, Dog, Ball)." 
+                     data-duration="7:18">
+                    <div class="video-thumb-wrap">
+                        <div class="video-yt-badge"><span class="yt-dot"></span> ISLRTC • Module 2.1</div>
+                        <img class="video-thumb-img" src="https://img.youtube.com/vi/0emXzSDO61U/hqdefault.jpg" alt="Module 2.1: Manual Alphabet & Fingerspelling" loading="lazy">
+                        <div class="video-play-btn">▶</div>
+                        <span class="video-duration-badge">7:18</span>
+                    </div>
+                    <div class="video-content">
+                        <h3 class="video-title">Module 2.1: Manual Alphabet & Fingerspelling</h3>
+                        <p class="video-desc">Master two-handed ISL alphabet spelling with real-world examples including names and everyday words.</p>
+                        <div class="video-meta">
+                            <span>ISLRTC Official</span>
+                            <span style="color:var(--color-primary); font-weight:600;">Play Video ▶</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 6: 1-5lDI6Xwks -->
+                <div class="video-card" 
+                     data-video-id="1-5lDI6Xwks" 
+                     data-youtube-url="https://www.youtube.com/watch?v=1-5lDI6Xwks&list=PLFjydPMg4DapfRTBMokl09Ht-fhMOAYf6&index=14" 
+                     data-channel="ISLRTC Official Course" 
+                     data-title="Module 4.1: Describing Colors, Shapes & Sizes" 
+                     data-desc="Master spatial descriptions for everyday objects using signs for vibrant colors, shapes, and dimensions." 
+                     data-duration="8:40">
+                    <div class="video-thumb-wrap">
+                        <div class="video-yt-badge"><span class="yt-dot"></span> ISLRTC • Module 4.1</div>
+                        <img class="video-thumb-img" src="https://img.youtube.com/vi/1-5lDI6Xwks/hqdefault.jpg" alt="Module 4.1: Describing Colors, Shapes & Sizes" loading="lazy">
+                        <div class="video-play-btn">▶</div>
+                        <span class="video-duration-badge">8:40</span>
+                    </div>
+                    <div class="video-content">
+                        <h3 class="video-title">Module 4.1: Describing Colors, Shapes & Sizes</h3>
+                        <p class="video-desc">Expressive spatial signs for colors, geometric shapes, and relative dimensions of real-world objects.</p>
+                        <div class="video-meta">
+                            <span>Object Descriptions</span>
+                            <span style="color:var(--color-primary); font-weight:600;">Play Video ▶</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         11. FEATURE HIGHLIGHTS
+         ========================================================================== -->
+    <section class="section section-white" id="features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Core Capabilities</div>
+                <h2 class="section-title">Designed for <span class="text-gradient">Real-Time Communication</span></h2>
+                <p class="section-description">
+                    Engineered to deliver high recognition precision and natural linguistic output seamlessly on consumer devices.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">⚡</div>
+                    <h3 class="feature-title">Real-Time Recognition</h3>
+                    <p class="feature-desc">Recognize gestures directly through the camera stream with continuous landmark tracking and minimal lag.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">📝</div>
+                    <h3 class="feature-title">Text Translation</h3>
+                    <p class="feature-desc">Convert recognized signs into clear, cohesive sentences formatted for immediate reading on screen.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">🇮🇳</div>
+                    <h3 class="feature-title">Multi-Language Support</h3>
+                    <p class="feature-desc">Simultaneous outputs in English, Hindi (हिंदी), and Kannada (ಕನ್ನಡ) for true local accessibility in India.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">🔊</div>
+                    <h3 class="feature-title">Speech Output</h3>
+                    <p class="feature-desc">Convert translated text into audible voice audio with one tap, allowing effortless two-way conversation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         12. PROJECT TEAM (EDITABLE PROFILE CARDS)
+         ========================================================================== -->
+    <section class="section section-light" id="team">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">The Innovators</div>
+                <h2 class="section-title">Meet <span class="text-gradient">the Team</span></h2>
+                <p class="section-description">
+                    "Built with technology, teamwork and a vision for accessible communication."
+                </p>
+            </div>
+
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-card">
+                    <div class="team-avatar-wrap">
+                        <svg class="team-avatar-img" viewBox="0 0 100 100" fill="none">
+                            <rect width="100" height="100" fill="#e2e8f0"/>
+                            <circle cx="50" cy="38" r="20" fill="#94a3b8"/>
+                            <path d="M20 90 C20 65 35 60 50 60 C65 60 80 65 80 90 Z" fill="#94a3b8"/>
+                        </svg>
+                    </div>
+                    <h3 class="team-name">[ARJUN URS R]</h3>
+                    <div class="team-role">AI / Machine Learning</div>
+                    <p class="team-bio">Dataset curation, MediaPipe integration, neural network training, and gesture landmark classification.</p>
+                    <div class="team-socials">
+                        <a href="#" class="social-link" title="LinkedIn">in</a>
+                        <a href="#" class="social-link" title="GitHub">gh</a>
+                        <a href="#" class="social-link" title="Portfolio">🌐</a>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-card">
+                    <div class="team-avatar-wrap">
+                        <svg class="team-avatar-img" viewBox="0 0 100 100" fill="none">
+                            <rect width="100" height="100" fill="#e2e8f0"/>
+                            <circle cx="50" cy="38" r="20" fill="#94a3b8"/>
+                            <path d="M20 90 C20 65 35 60 50 60 C65 60 80 65 80 90 Z" fill="#94a3b8"/>
+                        </svg>
+                    </div>
+                    <h3 class="team-name">[GANAVI K P]</h3>
+                    <div class="team-role">Frontend / UI UX</div>
+                    <p class="team-bio">Modern responsive landing page, glassmorphism design system, WebRTC camera feed, and accessibility.</p>
+                    <div class="team-socials">
+                        <a href="#" class="social-link" title="LinkedIn">in</a>
+                        <a href="#" class="social-link" title="GitHub">gh</a>
+                        <a href="#" class="social-link" title="Portfolio">🌐</a>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="team-card">
+                    <div class="team-avatar-wrap">
+                        <svg class="team-avatar-img" viewBox="0 0 100 100" fill="none">
+                            <rect width="100" height="100" fill="#e2e8f0"/>
+                            <circle cx="50" cy="38" r="20" fill="#94a3b8"/>
+                            <path d="M20 90 C20 65 35 60 50 60 C65 60 80 65 80 90 Z" fill="#94a3b8"/>
+                        </svg>
+                    </div>
+                    <h3 class="team-name">[NITHYA R P]</h3>
+                    <div class="team-role">Backend / API</div>
+                    <p class="team-bio">Flask microservices, multithreaded frame inference pipeline, regional translation, and TTS integration.</p>
+                    <div class="team-socials">
+                        <a href="#" class="social-link" title="LinkedIn">in</a>
+                        <a href="#" class="social-link" title="GitHub">gh</a>
+                        <a href="#" class="social-link" title="Portfolio">🌐</a>
+                    </div>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="team-card">
+                    <div class="team-avatar-wrap">
+                        <svg class="team-avatar-img" viewBox="0 0 100 100" fill="none">
+                            <rect width="100" height="100" fill="#e2e8f0"/>
+                            <circle cx="50" cy="38" r="20" fill="#94a3b8"/>
+                            <path d="M20 90 C20 65 35 60 50 60 C65 60 80 65 80 90 Z" fill="#94a3b8"/>
+                        </svg>
+                    </div>
+                    <h3 class="team-name">[MANOJ ST ]</h3>
+                    <div class="team-role">Research / Documentation</div>
+                    <p class="team-bio">ISL linguistic conventions, system evaluation benchmarking, project thesis, and comprehensive testing.</p>
+                    <div class="team-socials">
+                        <a href="#" class="social-link" title="LinkedIn">in</a>
+                        <a href="#" class="social-link" title="GitHub">gh</a>
+                        <a href="#" class="social-link" title="Portfolio">🌐</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         13. PROJECT OBJECTIVE / OUR MISSION
+         ========================================================================== -->
+    <section class="mission-section">
+        <div class="mission-glow"></div>
+        <div class="container mission-content">
+            <div class="mission-icon">🤟</div>
+            <h2 class="mission-title">Our Mission</h2>
+            <p class="mission-quote">
+                "To make communication more inclusive by using artificial intelligence to understand Indian Sign Language and provide accessible language and speech output."
+            </p>
+            <div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap;">
+                <div style="background:rgba(255,255,255,0.08); padding:10px 24px; border-radius:9999px; font-size:0.9rem; border:1px solid rgba(255,255,255,0.15);">
+                    ✨ AI For Accessibility
+                </div>
+                <div style="background:rgba(255,255,255,0.08); padding:10px 24px; border-radius:9999px; font-size:0.9rem; border:1px solid rgba(255,255,255,0.15);">
+                    🤝 Inclusive Society
+                </div>
+                <div style="background:rgba(255,255,255,0.08); padding:10px 24px; border-radius:9999px; font-size:0.9rem; border:1px solid rgba(255,255,255,0.15);">
+                    🌐 Multilingual India
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         14. CALL TO ACTION (CTA)
+         ========================================================================== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Communicate?</h2>
+                    <p class="cta-desc">
+                        Put your hands in front of the camera and let AI understand your signs in real-time.
+                    </p>
+                    <a href="camera.html" class="btn cta-btn-main btn-glow">
+                        <span>OPEN CAMERA →</span>
+                    </a>
+                    <div class="cta-subtext">
+                        Start Real-Time ISL Recognition • Runs Locally In Your Browser
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         15. FOOTER
+         ========================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Col -->
+                <div class="footer-brand">
+                    <a href="#home" class="nav-brand">
+                        <div class="nav-logo-wrap">
+                            <span class="nav-logo-icon">🤟</span>
+                        </div>
+                        <div class="nav-brand-title">
+                            ISL<span>Vision</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">
+                        AI-powered Indian Sign Language Recognition and Translation System bridging communication barriers between Deaf and hearing communities.
+                    </p>
+                </div>
+
+                <!-- Explore Col -->
+                <div>
+                    <h4 class="footer-col-title">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#about" class="footer-link">About ISL</a></li>
+                        <li><a href="#how-it-works" class="footer-link">How It Works</a></li>
+                        <li><a href="#learn" class="footer-link">Learn ISL</a></li>
+                    </ul>
+                </div>
+
+                <!-- Project Col -->
+                <div>
+                    <h4 class="footer-col-title">Project</h4>
+                    <ul class="footer-links">
+                        <li><a href="#features" class="footer-link">Features</a></li>
+                        <li><a href="#technology" class="footer-link">Technology</a></li>
+                        <li><a href="#team" class="footer-link">Team</a></li>
+                        <li><a href="#gallery" class="footer-link">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Connect Col -->
+                <div>
+                    <h4 class="footer-col-title">Connect</h4>
+                    <ul class="footer-links">
+                        <li><a href="camera.html" class="footer-link" style="color:var(--color-cyan); font-weight:600;">Open Camera Recognition →</a></li>
+                        <li><a href="https://github.com" target="_blank" rel="noopener" class="footer-link">GitHub Repository</a></li>
+                        <li><a href="mailto:contact@islvision.org" class="footer-link">Project Email</a></li>
+                        <li><a href="#about" class="footer-link">Project Documentation</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>
+                    © 2026 ISL Vision. Built for accessible communication.
+                </div>
+                <button class="back-to-top-btn" id="backToTopBtn">
+                    <span>Back to Top</span>
+                    <span>↑</span>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+         16. LIGHTBOX MODAL (GALLERY)
+         ========================================================================== -->
+    <div class="modal" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="galleryModalTitle">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">✕</button>
+            <div class="modal-body">
+                <img id="galleryModalImg" class="modal-img" src="" alt="ISL in Action detail">
+                <h3 id="galleryModalTitle" class="modal-title">Indian Sign Language</h3>
+                <p id="galleryModalDesc" class="modal-desc">Detailed view of sign gesture expression.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         17. VIDEO MODAL (VIDEO TUTORIALS)
+         ========================================================================== -->
+    <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">✕</button>
+            <div class="modal-body">
+                <div id="videoPlayerContainer" style="margin-bottom:20px;"></div>
+                <h3 id="videoModalTitle" class="modal-title">Lesson Overview</h3>
+                <p id="videoModalDesc" class="modal-desc">Educational preview.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Landing Page Interactive Script -->
+    <script src="landing.js"></script>
+
+</body>
+
+</html>
